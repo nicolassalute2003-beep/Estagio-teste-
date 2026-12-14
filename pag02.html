@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGENDAMENTO</title>
+        <style>
+        body {
+            background-color: rgb(118, 61, 40);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: rgba(218, 114, 73, 0.736);
+            background-color: rgb(215, 186, 127);
+        }
+        h3 {
+            color: azure;
+        }
+        p {
+            color: aliceblue;
+        }
+        li {
+            color: aliceblue;
+            list-style-position: inside;
+        }
+        address {
+            text-align: left;
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+<h1>AGENDAMENTO</h1>
+
+<p>Escolha o serviço (digite 1, 2 ou 3):</p>
+<ul>
+    <li>1 - Corte</li>
+    <li>2 - Corte e barba</li>
+    <li>3 - Corte, barba e nariz</li>
+</ul>
+<input type="number" id="servico">
+<p>Horários disponíveis:</p>
+<p id="horarios"></p>
+<p>Digite o horário que você quer (só o número, ex.: 14):</p>
+<input type="number" id="horario">
+
+<input type="button" value="Agendar" onclick="agendar()">
+
+<p id="resultado"></p>
+
+<script src="pag.js"></script>
+</body>
+</html>
